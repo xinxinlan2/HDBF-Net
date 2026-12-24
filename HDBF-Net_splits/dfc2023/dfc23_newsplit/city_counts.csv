@@ -1,0 +1,12 @@
+city,available,train,val,test,excluded
+Barcelona,90,61,10,9,10
+Berlin,566,418,68,63,17
+Brasilia,246,177,22,20,27
+Copenhagen,216,152,20,22,22
+NewDelhi,131,91,18,13,9
+NewYork,108,77,9,11,11
+Portsmouth,151,103,15,15,18
+Rio,93,70,11,9,3
+SanDiego,108,77,11,9,11
+SaoLuis,30,30,0,0,0
+Sydney,34,34,0,0,0
